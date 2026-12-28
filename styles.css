@@ -1,0 +1,122 @@
+:root {
+  --link: #0b67a8;
+  --accent: #0b70c0;
+  --text: #0a0a0a;
+  --bar: #ffc152;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  border-top: 5px solid var(--bar);
+  background: #fff;
+  color: var(--text);
+  font: 400 17.8px/28.2px Rubik, "Helvetica Neue", Arial, sans-serif;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; cursor: pointer; border: 0; background: none; }
+svg { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linejoin: round; }
+
+.page { max-width: 1056px; margin: 0 auto; padding: 32px 30px 48px 25px; }
+
+/* Header */
+.page-header { display: flex; justify-content: space-between; gap: 16px; }
+h1 { margin: 0; font-size: 44px; font-weight: 300; line-height: 50px; }
+
+.categories {
+  margin-top: 13px;
+  padding: 0;
+  color: var(--accent);
+  font-size: 15px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.categories::after {
+  content: "";
+  display: inline-block;
+  margin-left: 8px;
+  vertical-align: 2px;
+  border: 5px solid transparent;
+  border-top: 6px solid currentColor;
+  border-bottom: 0;
+}
+
+.actions { display: flex; align-items: flex-start; gap: 11px; padding-top: 7px; }
+.btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  height: 39px;
+  padding: 0 14px;
+  border-radius: 5px;
+  background: #000;
+  color: #fff;
+  font-size: 14.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.btn:hover { background: #333; }
+.btn svg { width: 23px; height: 23px; }
+.more { display: grid; gap: 3px; padding: 10px 17px; }
+.more span { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+
+/* Article */
+article { margin-top: 38px; }
+article::after { content: ""; display: block; clear: both; }
+article p { margin: 0 0 24px; }
+article .intro { margin-bottom: 20px; font-size: 19.3px; line-height: 30.7px; }
+
+h2 {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin: 0 0 10px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #ccc;
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 36px;
+}
+h2 svg { width: 17px; height: 17px; color: var(--accent); stroke-width: 3; }
+
+/* Images */
+figure { float: right; margin: 0; }
+.frame { position: relative; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { margin-top: 8px; color: #3a3a3a; font-size: 14.5px; line-height: 22px; }
+.badge {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  width: 29px;
+  height: 29px;
+  padding: 7px;
+  border-radius: 50%;
+  background: rgb(80 70 75 / .75);
+  color: #fff;
+}
+
+.fig-main { width: 301px; margin: -10px 0 20px 27px; }
+.fig-main img { width: 190px; margin: 0 auto; }
+.fig-main figcaption { margin-top: 14px; }
+.fig-comic { clear: right; width: 596px; margin: -1px 0 20px 6px; }
+.fig-purple { clear: right; width: 151px; margin: -14px 0 20px 20px; }
+.last { max-width: 800px; }
+
+@media (max-width: 900px) {
+  .fig-comic { float: none; width: 100%; max-width: 600px; margin: 0 auto 24px; }
+}
+
+@media (max-width: 640px) {
+  .page { padding: 20px 16px 40px; }
+  .page-header { flex-wrap: wrap; }
+  h1 { font-size: 34px; line-height: 42px; }
+  .actions { padding-top: 0; }
+  article { margin-top: 24px; }
+  .fig-main, .fig-purple { float: none; width: 100%; margin: 0 0 24px; }
+  .fig-main figcaption { text-align: center; }
+  .fig-purple .frame { width: 180px; margin: 0 auto; }
+}

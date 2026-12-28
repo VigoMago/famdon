@@ -1,0 +1,15 @@
+{
+  "name": "joe-cool-wiki",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-page static wiki article about Joe Cool",
+  "scripts": {
+    "start": "serve . --no-clipboard"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "serve": "^14.2.5"
+  }
+}
